@@ -1,4 +1,3 @@
-### ChronicalRest
 ## API documentation
 All database calls are done by performing a GET or a POST request to the REST api
 Possible queries are:
