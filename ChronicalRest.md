@@ -1,4 +1,4 @@
-## API documentation
+# API documentation
 All database calls are done by performing a GET or a POST request to the REST api
 Possible queries are:
 - Get a list of all drugs in the database
@@ -9,6 +9,12 @@ Possible queries are:
 
 All calls go to the address: <<server ip>>/Chronic/rest/
 This is the **base URL**.
+
+# REST Calls
+All rest calls are built in the same way. 
+##Example - Get a list of all drugs (other lists are equivalent)
+###GET 
+
 
 #Structure
 Our API is built upon a structure that works with three different types of classes. For every type of objects that is neccesary, we have an entity. An example of one of these entities is Symptom. These are represented by java classes. These classes are serializable to JSON to store in the mongo database and to retrieve to the javascript end of the client app. 
