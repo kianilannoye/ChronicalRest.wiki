@@ -14,13 +14,13 @@ This is the **base URL**.
 All rest calls are built in the same way. 
 ##Example - Get a list of all drugs (other lists are equivalent)
 ###Request
-****URL:**** http://tw06v033.ugent.be/Chronic/rest/DrugService/drugs
-****Method:**** GET
-****Header 1:**** Content-Type: application/json
-****Header 2:**** Authorization: **ASK HOW AUTHORIZATION IS DONE (won't show this here because of security reasons**
-****Request Body:**** Empty
+*URL:* http://tw06v033.ugent.be/Chronic/rest/DrugService/drugs
+*Method:* GET
+*Header 1:* Content-Type: application/json
+*Header 2:* Authorization: *ASK HOW AUTHORIZATION IS DONE (won't show this here because of security reasons)*
+*Request Body:* Empty
 ###Response
-****Response: **** 200 - OK
+*Response: * 200 - OK
 
 
 
