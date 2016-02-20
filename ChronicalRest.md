@@ -23,7 +23,99 @@ All rest calls are built in the same way.
 * Request Body: Empty
 
 ###Response
-* Response: * 200 - OK
+Responses: 
+* 200 - OK
+* 403 - Forbidden (wrong authentication)
+
+Response Body:
+* 200: JSON array with all drugs. For example:
+`[
+  {
+    "description": "Subcutane injectie",
+    "drugID": 1,
+    "name": "Imitrex 6mg"
+  },
+  {
+    "description": "Tablet",
+    "drugID": 3,
+    "name": "Ibuprofen / Brufen 600mg"
+  },
+  {
+    "description": "Tablet",
+    "drugID": 4,
+    "name": "Naproxen / Apranax 550mg"
+  },
+  {
+    "description": "Tablet",
+    "drugID": 5,
+    "name": "Naproxen / Apranax 275mg"
+  },
+  {
+    "description": "Tablet",
+    "drugID": 6,
+    "name": "Sumatriptan 100mg"
+  },
+  {
+    "description": "Tablet",
+    "drugID": 7,
+    "name": "Almotriptan / Almogran 12.5mg"
+  },
+  {
+    "description": "Tablet",
+    "drugID": 8,
+    "name": "Maxalt 10mg"
+  },
+  {
+    "description": "Tablet",
+    "drugID": 9,
+    "name": "Zolmitriptan / Zomig 2.5mg"
+  },
+  {
+    "description": "Tablet",
+    "drugID": 10,
+    "name": "Migard / Frovatex 2.5mg"
+  },
+  {
+    "description": "Tablet",
+    "drugID": 11,
+    "name": "Relert 40mg"
+  },
+  {
+    "description": "Tablet of bruistablet",
+    "drugID": 2,
+    "name": "Paracetamol / Dafalgan 1000mg"
+  },
+  {
+    "description": "Tablet",
+    "drugID": 12,
+    "name": "Ibuprofen / Brufen 400mg"
+  },
+  {
+    "description": "Tablet",
+    "drugID": 13,
+    "name": "Ibuprofen / Brufen 800mg"
+  },
+  {
+    "description": "",
+    "drugID": 14,
+    "name": "Diclofenac / Cataflam 50mg"
+  },
+  {
+    "description": "Suppo",
+    "drugID": 15,
+    "name": "Indometacine / Dolcidium 100mg"
+  },
+  {
+    "description": "Tablet",
+    "drugID": 16,
+    "name": "Metoclopramide / Primperan 10mg"
+  },
+  {
+    "description": "Tablet",
+    "drugID": 17,
+    "name": "Domperidone / Motilium 10mg"
+  }
+]`
 
 
 
