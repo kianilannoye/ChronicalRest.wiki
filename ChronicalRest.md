@@ -1,11 +1,12 @@
 # API documentation
 All database calls are done by performing a GET or a POST request to the REST api
+
 Possible queries are:
-- Get a list of all drugs in the database
-- Get a list of all symptoms in the database
-- Get a list of all triggers in the database
+- Get a list of all drugs/symptoms/triggers/patients/headaches in the database
 - Get a patient in the database through firstName and lastName (*must be authenticated*)
-- Store a new patient in the database
+- Store new entities in the database
+- Update database entities
+- Delete database entities
 
 All calls go to the address: <<server ip>>/Chronic/rest/
 This is the **base URL**.
@@ -181,6 +182,20 @@ Response Body:
 }'
 
 * 409/422 - Empty
+
+
+Same goes for medicines and headaches, following the structure of the database
+
+***
+
+#Further Method calls
+Next operations are possible by providing the parameters in between the '(' and ')':
+
+* GET PatientService/patients?firstName=(firstname)&lastName=(lastname)
+* GET PatientService/advice?patientID=(patientID)
+* GET PatientService/login  **-> returns full User object (except password) **
+* PUT PatientService/patients (JSON USER) -> returns full user object (except password) and 201 if created
+* POST PatientService/patients/update (JSON USER) -> returns full user object (except password) and 202 if changed
 
 
 
