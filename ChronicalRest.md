@@ -19,8 +19,9 @@ All rest calls are built in the same way.
 * URL: http://tw06v033.ugent.be/Chronic/rest/DrugService/drugs
 * Method: GET
 * Header 1: Content-Type: application/json
-* Header 2: Authorization: *ASK HOW AUTHORIZATION IS DONE (won't show this here because of security reasons)*
+* Header 2: Authorization: ASK HOW AUTHORIZATION IS DONE (won't show this here because of security reasons)
 * Request Body: Empty
+
 ###Response
 * Response: * 200 - OK
 
